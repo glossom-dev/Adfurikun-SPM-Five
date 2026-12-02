@@ -10,7 +10,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/glossom-dev/Adfurikun-SPM-Core.git",
-            exact: "4.5.1-alpha.1"
+            exact: "4.5.1"
         ),
     ],
     targets: [
